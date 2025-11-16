@@ -1,0 +1,17 @@
+.feed {
+  flex: 1;
+  max-width: 680px;
+}
+
+.posts-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+@media (max-width: 768px) {
+  .feed {
+    max-width: 100%;
+  }
+}
+
